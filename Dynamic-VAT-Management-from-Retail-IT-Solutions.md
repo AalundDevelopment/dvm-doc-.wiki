@@ -3,7 +3,7 @@
 <head>
 <meta http-equiv=Content-Type content="text/html; charset=windows-1252">
 <meta name=Generator content="Microsoft Word 15 (filtered)">
-<title>Dynamic VAT Management</title>
+Dynamic VAT Management
 <style>
 <!--
  /* Font Definitions */
@@ -283,7 +283,7 @@ ul
 
 <div class=WordSection1>
 
-<p class=MsoSubtitle align=left style='text-align:left'>DVM ver. ï¿½1.1.0.6</p>
+<p class=MsoSubtitle align=left style='text-align:left'>DVM ver. 19.1.0.6</p>
 
 <p class=MsoSubtitle align=left style='text-align:left'>Retail-ITS: 17.08.21</p>
 
