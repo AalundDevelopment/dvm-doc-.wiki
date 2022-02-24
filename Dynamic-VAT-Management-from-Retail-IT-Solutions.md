@@ -512,7 +512,7 @@ style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span
 lang=EN-US>3.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span><span lang=EN-US>{{companyId}} - DBC/LSCENTRAL Company ID</span></p>
 
-<p class=MsoNormal><i>Bemï¿½rk I kodeeksempler, er skal {{ï¿½}} erstattes af den
+<p class=MsoNormal><i>Bemærk I kodeeksempler, er skal {{ï¿½}} erstattes af den
 tilhï¿½rende vï¿½rdi.</i></p>
 
 <p class=MsoNormal>&nbsp;</p>
@@ -551,7 +551,7 @@ color:black'>{{url}} og {{companyId}} oplyses af LSCentral konsulenten.</span></
 
 <p class=MsoNormal style='margin:0cm;margin-bottom:.0001pt;line-height:13.5pt;
 background:#FFFFFE'><i><span style='font-size:9.0pt;font-family:Consolas;
-color:black'>Det samme gï¿½lder for tenant, hvis dette ikke er Default, eller
+color:black'>Det samme gælder for tenant, hvis dette ikke er Default, eller
 hvis tenant ikke skal angives.</span></i></p>
 
 <p class=MsoNormal><span class=resolvedvariable><span style='font-size:9.0pt;
